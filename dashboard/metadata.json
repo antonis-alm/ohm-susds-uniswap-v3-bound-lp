@@ -1,0 +1,5 @@
+{
+  "display_name": "Immutable OHM/sUSDS Exact-Pool LP",
+  "description": "Read-only monitoring for the attested OHM/sUSDS Uniswap V3 LP, exact-pool valuation, and manual-only teardown policy.",
+  "icon": "🔒"
+}

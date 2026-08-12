@@ -1,0 +1,59 @@
+{
+  "chain": "ethereum",
+  "protocol": "uniswap_v3",
+  "pool_address": "0x0858e2b0f9d75f7300b38d64482ac2c8df06a755",
+  "fee_tier": 3000,
+  "pool_token0_address": "0x64aa3364f17a4d01c6f1751fd97c2bd3d7e7f1d5",
+  "pool_token1_address": "0xa3931d71877c0e7a3148cb7eb4463524fec27fbd",
+  "base_token": {
+    "symbol": "OHM",
+    "address": "0x64aa3364f17a4d01c6f1751fd97c2bd3d7e7f1d5"
+  },
+  "quote_token": {
+    "symbol": "sUSDS",
+    "address": "0xa3931d71877c0e7a3148cb7eb4463524fec27fbd"
+  },
+  "market_key": "uniswap_v3:ethereum:0x0858e2b0f9d75f7300b38d64482ac2c8df06a755:3000:0x64aa3364f17a4d01c6f1751fd97c2bd3d7e7f1d5:0xa3931d71877c0e7a3148cb7eb4463524fec27fbd",
+  "portfolio_pct": "0.10",
+  "max_exposure_pct": "0.10",
+  "stop_loss_pct": "0.10",
+  "max_slippage": "0.005",
+  "range_half_width_pct": "0.05",
+  "teardown_policy": "MANUAL",
+  "force_action": "",
+  "attestations": {
+    "poolBinding": {
+      "status": "VERIFIED",
+      "version": 1,
+      "fingerprint": "0f6108edf57caed3800714aad108b59b6201b50165150574079d8461454d0481"
+    },
+    "tokenBinding": {
+      "status": "VERIFIED",
+      "version": 1,
+      "fingerprint": "0e3e66bfa9cbd8ff90d305d0831f9814fb1387a0660cd9919e5e1408d00f13c6"
+    },
+    "yieldPoolSourceBinding": {
+      "status": "VERIFIED",
+      "version": 1,
+      "fingerprint": "b6daa94d2c78a0f4c0ee029464fc3c5eba7c0028652c44f28bdbd2b3604f41d9"
+    }
+  },
+  "token_funding": [
+    {
+      "symbol": "OHM",
+      "address": "0x64aa3364f17a4d01c6f1751fd97c2bd3d7e7f1d5",
+      "amount": "100",
+      "amount_type": "usd"
+    },
+    {
+      "symbol": "sUSDS",
+      "address": "0xa3931d71877c0e7a3148cb7eb4463524fec27fbd",
+      "amount": "100",
+      "amount_type": "usd"
+    }
+  ],
+  "anvil_funding": {
+    "0x64aa3364f17a4d01c6f1751fd97c2bd3d7e7f1d5": "0",
+    "0xa3931d71877c0e7a3148cb7eb4463524fec27fbd": "0"
+  }
+}

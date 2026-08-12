@@ -1,0 +1,10 @@
+[project]
+name = "ohm_susds_uniswap_v3_bound_lp"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "almanak>=2.24.1rc26",
+]
+
+[tool.almanak.run]
+interval = 60
